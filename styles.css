@@ -204,6 +204,32 @@ main {
   margin: 0;
 }
 
+#faq {
+  margin-top: 64px;
+  padding: 32px 20px;
+  background-color: var(--color-cream);
+  border-radius: 24px;
+}
+
+#faq-title {
+  margin-top: 0;
+}
+
+#faq details {
+  padding-block: 20px;
+  border-bottom: 1px solid var(--color-accent);
+}
+
+#faq summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+#faq summary:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
 @media (min-width: 768px) {
   #product {
     grid-template-columns: 1fr 1fr;
