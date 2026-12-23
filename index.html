@@ -36,6 +36,17 @@
                 <p class="product-price">
                     $38.00 <span>Sample price · 30 servings per tub</span>
                 </p>
+                <div class="tub-estimate" id="tub-estimate" data-price="38" data-servings="30" hidden>
+                    <label for="tub-quantity">Tubs</label>
+                    <select id="tub-quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                    <output id="tub-total" for="tub-quantity"></output>
+                </div>
                 <a class="button" href="#ingredients">Explore ingredients</a>
             </div>
         </section>

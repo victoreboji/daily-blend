@@ -187,3 +187,24 @@ const orderCopy = {
   flavor:"Chocolate"
 };
 console.log(orderCopy.flavor);
+
+const tubEstimate = document.querySelector("#tub-estimate");
+
+if (tubEstimate) {
+  const tubQuantity = tubEstimate.querySelector("#tub-quantity");
+  const tubTotal = tubEstimate.querySelector("#tub-total");
+  const pricePerTub = Number(tubEstimate.dataset.price);
+  const servingsPerTub = Number(tubEstimate.dataset.servings);
+  const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+
+  function updateTubEstimate() {
+    const tubs = Number(tubQuantity.value);
+    const price = dollars.format(tubs * pricePerTub);
+    const servings = tubs * servingsPerTub;
+    tubTotal.textContent = `Estimated total: ${price} · ${servings} servings`;
+  }
+
+  tubQuantity.addEventListener("change", updateTubEstimate);
+  updateTubEstimate();
+  tubEstimate.hidden = false;
+}
